@@ -36,3 +36,7 @@ Download the `.deb` from the **Releases** tab, open it in **Sileo**, install, an
 ```bash
 dpkg -i /var/mobile/Documents/com.nyxvil.airdropfx_0.0.39-1+debug_iphoneos-arm64.deb
 killall -9 SpringBoard
+##my contacts:
+##https://www.instagram.com/mecipsa628/  ----> INSTAGRAM
+##https://www.tiktok.com/@luxur857?_r=1&_t=ZS-9CPjmfZ2Zb6 ------> TIKTOK
+##https://discord.gg/VAdZ8YWF ----> Discord
