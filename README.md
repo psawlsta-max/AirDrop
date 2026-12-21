@@ -1,4 +1,4 @@
-# AirDropFX
+# AirDrop
 
 A Metal visual signature inspired by AirDrop for **iOS 16 rootless** (`arm64`).  
 Top-edge glow, ripples, and fluid reflections at the heart of `SpringBoard`—designed to complement the moment without getting in the way.
